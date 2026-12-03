@@ -1,15 +1,15 @@
 {
   "market": "NSE India",
-  "generatedAt": "2026-12-02T06:40:03.705185+00:00",
+  "generatedAt": "2026-12-03T11:04:54.672210+00:00",
   "universeSize": 2429,
   "pricedUniverseSize": 2429,
   "failureCount": 0,
   "marketTrend": {
     "symbol": "^NSEI",
     "label": "Nifty 50",
-    "latestClose": 25553.2,
-    "ema200": 24159.78,
-    "timestamp": 1796183100,
+    "latestClose": 25648.5,
+    "ema200": 24175.75,
+    "timestamp": 1796269500,
     "isBullish": true,
     "filterApplied": true
   },
@@ -18,14 +18,14 @@
       "scanId": "50-100",
       "label": "50 / 100 EMA cross",
       "file": "ema-50-100-crosses.json",
-      "resultCount": 263,
+      "resultCount": 270,
       "rule": "Bullish 50 EMA / 100 EMA crossover within last 60 daily sessions with RSI, ADX, volume, turnover, extension, and Nifty trend filters"
     },
     {
       "scanId": "50-200",
       "label": "50 / 200 EMA cross",
       "file": "ema-50-200-crosses.json",
-      "resultCount": 189,
+      "resultCount": 191,
       "rule": "Bullish 50 EMA / 200 EMA crossover within last 60 daily sessions with RSI, ADX, volume, turnover, extension, and Nifty trend filters"
     },
     {
@@ -46,7 +46,7 @@
       "scanId": "slope-50",
       "label": "50 EMA slope reversal",
       "file": "ema-slope-50-crosses.json",
-      "resultCount": 1498,
+      "resultCount": 1512,
       "rule": "50 EMA slope reversal (negative for >= 10 days, then turned positive) within last 60 daily sessions"
     }
   ]
