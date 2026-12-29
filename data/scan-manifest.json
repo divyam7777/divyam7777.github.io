@@ -1,15 +1,15 @@
 {
   "market": "NSE India",
-  "generatedAt": "2026-12-24T16:13:10.142273+00:00",
-  "universeSize": 2459,
-  "pricedUniverseSize": 2459,
+  "generatedAt": "2026-12-29T17:00:20.662270+00:00",
+  "universeSize": 2470,
+  "pricedUniverseSize": 2470,
   "failureCount": 0,
   "marketTrend": {
     "symbol": "^NSEI",
     "label": "Nifty 50",
-    "latestClose": 25280.4,
-    "ema200": 24390.67,
-    "timestamp": 1798083900,
+    "latestClose": 25274.85,
+    "ema200": 24409.32,
+    "timestamp": 1798515900,
     "isBullish": true,
     "filterApplied": true
   },
@@ -18,28 +18,28 @@
       "scanId": "50-100",
       "label": "50 / 100 EMA cross",
       "file": "ema-50-100-crosses.json",
-      "resultCount": 310,
+      "resultCount": 309,
       "rule": "Bullish 50 EMA / 100 EMA crossover within last 60 daily sessions with RSI, ADX, volume, turnover, extension, and Nifty trend filters"
     },
     {
       "scanId": "50-200",
       "label": "50 / 200 EMA cross",
       "file": "ema-50-200-crosses.json",
-      "resultCount": 185,
+      "resultCount": 187,
       "rule": "Bullish 50 EMA / 200 EMA crossover within last 60 daily sessions with RSI, ADX, volume, turnover, extension, and Nifty trend filters"
     },
     {
       "scanId": "squeeze-50-100",
       "label": "50 / 100 EMA squeeze",
       "file": "ema-squeeze-50-100-crosses.json",
-      "resultCount": 41,
+      "resultCount": 36,
       "rule": "Bullish 50 EMA / 100 EMA squeeze (gap < 1.0%) with RSI, ADX, volume, turnover, extension, and Nifty trend filters"
     },
     {
       "scanId": "squeeze-50-200",
       "label": "50 / 200 EMA squeeze",
       "file": "ema-squeeze-50-200-crosses.json",
-      "resultCount": 21,
+      "resultCount": 19,
       "rule": "Bullish 50 EMA / 200 EMA squeeze (gap < 1.0%) with RSI, ADX, volume, turnover, extension, and Nifty trend filters"
     },
     {
